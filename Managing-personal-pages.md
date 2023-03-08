@@ -3,8 +3,10 @@ This document provides instructions on how to handle personal pages on the [S&T 
 We provide each unit's member or collaborator with the possibility to have a personal page on the S&T website. This page can be referenced in publications, presentations, email signatures, and any other relevant place.
 
 # Structure of the pages
-Each unit's member or collaborator can have his/her personal page under the [_people/](_people/) folder; the name of the page must have the following format:
-<tt>name-surname.md</tt> (lowercase).
+Each unit's member or collaborator can have his/her personal page under the [_people/](../../blob/master/_people/) folder; the name of the page must have the following format (lowercase):
+<blockquote>
+name-surname.md
+</blockquote>
 
 Particular nomenclative rules:
 - in case of multiple names or surnames, they must all be separated by dashes (e.g., Marco Antonio De Angelis -> marco-antonio-de-angelis);
@@ -21,7 +23,10 @@ The personal pages are structured as follows:
 
 The sections with an asterisk (*) can be updated directly by the page's owner. The next sections aim to illustrate how to customize those sections.
 
-Upon creation, the personal page will be displayed as a link in your personal card on the [website](https://st.fbk.eu/people/). The link of the page follows the format <tt>ht<span>tps://st.fbk.eu/people/<b>name-surname</b></span></tt> (**without** the <tt>.md</tt> extension).
+Upon creation, the personal page will be displayed as a link in your personal card on the [website](https://st.fbk.eu/people/). The link of the page follows the format (**without** the <tt>.md</tt> extension):
+<blockquote>
+https://st.fbk.eu/people/name-surname
+</blockquote>
 
 # How to edit
 ## Technical indications
@@ -55,7 +60,7 @@ person: *your unique ID*
 ```
 
 ### Edit your biography
-After the preamble, you can insert your biography by using [Markdown](https://www.markdownguide.org/) syntax.
+After the preamble (i.e., after the closing `---`), you can insert your biography by using [Markdown](https://www.markdownguide.org/) syntax.
 
 Biographies should be strictly related to personal/working experiences.
 
