@@ -1,9 +1,9 @@
 This document provides instructions on how to handle personal pages on the [S&T website](https://st.fbk.eu).
 
-We provide each unit's member or collaborator with the possibility to have a personal page on the S&T website. This page can be referenced in publications, presentations, email signatures, and any other relevant place.
+We provide each unit member or collaborator with the possibility to have a personal page on the S&T website. This page can be referenced in publications, presentations, email signatures, and any other relevant place.
 
 # Structure of the pages
-Each unit's member or collaborator can have his/her personal page under the [_people/](../../blob/master/_people/) folder; the name of the page must have the following format (lowercase):
+Each unit member or collaborator can have his/her personal page under the [_people/](../../blob/master/_people/) folder; the name of the page must have the following format (lowercase):
 <blockquote>
 name-surname.md
 </blockquote>
@@ -13,7 +13,7 @@ Particular nomenclative rules:
 - in case of punctuation characters, they must be removed (e.g., Giuseppe Dall'Orso -> giuseppe-dallorso);
 - in case of accented characters, they must be normalized (e.g., Eleonora Chistè -> eleonora-chiste).
 
-The personal pages are structured as follows:
+Personal pages are structured as follows:
 - Header (name, surname, role within the unit)
 - Picture
 - Biography*
