@@ -3,7 +3,7 @@ This document provides instructions on how to handle personal pages on the [S&T 
 We provide each unit member or collaborator with the possibility to have a personal page on the S&T website. This page can be referenced in publications, presentations, email signatures, and any other relevant place.
 
 # Structure of the pages
-Each unit member or collaborator can have his/her personal page under the [_people/](../../blob/master/_people/) folder; the name of the page must have the following format (lowercase):
+Each unit member or collaborator can have his/her personal page under the [_people/](../blob/master/_people/) folder; the name of the page must have the following format (lowercase):
 <blockquote>
 name-surname.md
 </blockquote>
@@ -30,7 +30,7 @@ https://st.fbk.eu/people/name-surname
 
 # How to edit
 ## Technical indications
-For technical indications on how to edit the repository, visit [this guide](../Editing-the-repository).
+For technical indications on how to edit the repository, visit [this guide](Editing-the-repository).
 
 ## Edit your page
 Your personal page must start with the following preamble, so please do not modify it:
