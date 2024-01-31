@@ -110,14 +110,14 @@ Here you can find a list of links that you can insert within your profile. Use t
       <td><tt>https://www.researchgate.net/profile/<b>*value*</b></tt></td>
     </tr>
     <tr>
-      <td>Twitter</td>
-      <td>User's profile on Twitter</td>
-      <td><tt>https://twitter.com/<b>*value*</b></tt></td>
-    </tr>
-    <tr>
       <td>Website</td>
       <td>User's personal website</td>
       <td><tt><b>*value*</b></tt> (whole URL, including leading <tt>http(s)://</tt>)</td>
+    </tr>
+    <tr>
+      <td>X</td>
+      <td>User's profile on X (formerly Twitter)</td>
+      <td><tt>https://twitter.com/<b>*value*</b></tt></td>
     </tr>
   </tbody>
 </table>
