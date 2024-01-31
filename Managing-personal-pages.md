@@ -72,7 +72,7 @@ Here you can find a list of links that you can insert within your profile. Use t
     <tr>
       <td>CV</td>
       <td>User's curriculum vitae</td>
-      <td><tt><b>*value*</b></tt> (whole URL)</td>
+      <td><tt><b>*value*</b></tt> (whole URL, including leading <tt>http(s)://</tt>)</td>
     </tr>
     <tr>
       <td>dblp</td>
@@ -117,7 +117,7 @@ Here you can find a list of links that you can insert within your profile. Use t
     <tr>
       <td>Website</td>
       <td>User's personal website</td>
-      <td><tt><b>*value*</b></tt> (whole URL)</td>
+      <td><tt><b>*value*</b></tt> (whole URL, including leading <tt>http(s)://</tt>)</td>
     </tr>
   </tbody>
 </table>
